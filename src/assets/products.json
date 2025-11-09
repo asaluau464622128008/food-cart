@@ -1,0 +1,21 @@
+[
+  { "id": 89, "name": "Farmers Pick", "amt": "299", "shop": "Pizza Hut", "ftype": "Pizza", "pic": "https://www.app.tutorjoes.in/img/food/89.jpg", "latest": "No" },
+  { "id": 124, "name": "Paper Roast Dosa", "amt": "85", "shop": "Sri Saivihar", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/126.jpg", "latest": "No" },
+  { "id": 119, "name": "Alfredo Pasta", "amt": "185", "shop": "LAKSHMI FOOD", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/76.jpg", "latest": "Yes" },
+  { "id": 106, "name": "Chicken 65", "amt": "220", "shop": "Saleem Briyani", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/106.jpg", "latest": "No" },
+  { "id": 90, "name": "Momo Ha Meal", "amt": "245", "shop": "Pizza Hut", "ftype": "Pizza", "pic": "https://www.app.tutorjoes.in/img/food/90.jpg", "latest": "No" },
+  { "id": 28, "name": "Orange Juice", "amt": "70", "shop": "SPICE MALL", "ftype": "Juice", "pic": "https://www.app.tutorjoes.in/img/food/28.jpg", "latest": "No" },
+  { "id": 67, "name": "Milk Halwa", "amt": "77", "shop": "Shri Gupta Sweets", "ftype": "Sweet", "pic": "https://www.app.tutorjoes.in/img/food/67.jpg", "latest": "No" },
+  { "id": 120, "name": "Vegetable Soup", "amt": "123", "shop": "Sri Saivihar", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/120.jpg", "latest": "No" },
+  { "id": 125, "name": "Hyderabadi Chicken Dry", "amt": "235", "shop": "LAKSHMI FOOD", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/125.jpg", "latest": "No" },
+  { "id": 133, "name": "Spicy Chicken Afghani", "amt": "265", "shop": "Tandoori Wala", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/133.jpg", "latest": "No" },
+  { "id": 138, "name": "Veg Seekh Kebab", "amt": "230", "shop": "Tandoori Wala", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/138.jpg", "latest": "No" },
+  { "id": 73, "name": "Maal Doda", "amt": "48", "shop": "Gupta Sweets", "ftype": "Sweet", "pic": "https://www.app.tutorjoes.in/img/food/73.jpg", "latest": "No" },
+  { "id": 113, "name": "Jam Roll Cake", "amt": "130", "shop": "Mensingh & Wolsey", "ftype": "Cake", "pic": "https://www.app.tutorjoes.in/img/food/113.jpg", "latest": "No" },
+  { "id": 82, "name": "Momo Mia Choco Sundae Meal", "amt": "215", "shop": "Pizza Hut", "ftype": "Pizza", "pic": "https://www.app.tutorjoes.in/img/food/82.jpg", "latest": "No" },
+  { "id": 64, "name": "Classic Walnut Brownie", "amt": "99", "shop": "Shri Cake Zone", "ftype": "Cake", "pic": "https://www.app.tutorjoes.in/img/food/64.jpg", "latest": "Yes" },
+  { "id": 95, "name": "Cotton Candy Scoop", "amt": "159", "shop": "Cream & Fudge", "ftype": "IceCream", "pic": "https://www.app.tutorjoes.in/img/food/95.jpg", "latest": "No" },
+  { "id": 102, "name": "Veg Extravaganza Pizza", "amt": "219", "shop": "LAKSHMI FOOD", "ftype": "Pizza", "pic": "https://www.app.tutorjoes.in/img/food/102.jpg", "latest": "No" },
+  { "id": 137, "name": "Cream of Chicken Soup", "amt": "155", "shop": "Tandoori Wala", "ftype": "Soup", "pic": "https://www.app.tutorjoes.in/img/food/137.jpg", "latest": "No" },
+  { "id": 105, "name": "Paratha", "amt": "65", "shop": "Pugal Bawa Tiffen Center", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/105.jpg", "latest": "No" }
+]

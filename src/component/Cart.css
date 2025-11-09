@@ -1,0 +1,38 @@
+.cart-product {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #333;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  color: white;
+  gap: 20px; /* space between remove-btn, image, and details */
+}
+
+.cart-product img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cart-product-details {
+  flex: 1;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.remove-btn:hover {
+  background-color: #e60000;
+  transform: scale(1.05);
+}
